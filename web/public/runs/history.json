@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-14T223302.json",
+    "runId": "2026-12-14T22:33:02.536Z",
+    "startedAt": "2026-12-14T22:33:02.536Z",
+    "source": "airwallex-sandbox",
+    "floorHeldEveryWeek": true,
+    "reconciledEveryWeek": true,
+    "walletsMatch": true,
+    "decisions": 5,
+    "byClaude": 0,
+    "movements": 22
+  },
+  {
     "file": "2026-12-13T195449.json",
     "runId": "2026-12-13T19:54:49.233Z",
     "startedAt": "2026-12-13T19:54:49.233Z",
