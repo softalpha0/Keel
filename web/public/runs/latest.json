@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "airwallex-sandbox",
-  "runId": "2026-12-16T15:57:16.520Z",
-  "startedAt": "2026-12-16T15:57:16.519Z",
-  "finishedAt": "2026-12-16T16:00:32.464Z",
+  "runId": "2026-12-17T11:39:14.788Z",
+  "startedAt": "2026-12-17T11:39:14.788Z",
+  "finishedAt": "2026-12-17T11:42:36.429Z",
   "currency": "USD",
   "fund": {
     "size": 10000000,
-    "reserveFloor": 796332771,
-    "openingBalance": 803332771
+    "reserveFloor": 790982295,
+    "openingBalance": 797982295
   },
   "borrowers": [
     {
@@ -30,71 +30,71 @@
   "weeks": [
     {
       "week": 1,
-      "platformBalance": 803332771,
-      "expectedBalance": 803332771,
+      "platformBalance": 797982295,
+      "expectedBalance": 797982295,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 2,
-      "platformBalance": 803332771,
-      "expectedBalance": 803332771,
+      "platformBalance": 797982295,
+      "expectedBalance": 797982295,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 3,
-      "platformBalance": 801132771,
-      "expectedBalance": 801132771,
+      "platformBalance": 795782295,
+      "expectedBalance": 795782295,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 4,
-      "platformBalance": 799208533,
-      "expectedBalance": 799208533,
+      "platformBalance": 793858057,
+      "expectedBalance": 793858057,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 5,
-      "platformBalance": 796761122,
-      "expectedBalance": 796761122,
+      "platformBalance": 791410646,
+      "expectedBalance": 791410646,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 6,
-      "platformBalance": 797039977,
-      "expectedBalance": 797039977,
+      "platformBalance": 791689501,
+      "expectedBalance": 791689501,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 7,
-      "platformBalance": 797310322,
-      "expectedBalance": 797310322,
+      "platformBalance": 791959846,
+      "expectedBalance": 791959846,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 8,
-      "platformBalance": 797533425,
-      "expectedBalance": 797533425,
+      "platformBalance": 792182949,
+      "expectedBalance": 792182949,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 9,
-      "platformBalance": 797758456,
-      "expectedBalance": 797758456,
+      "platformBalance": 792407980,
+      "expectedBalance": 792407980,
       "reconciled": true,
       "floorHeld": true
     },
     {
       "week": 10,
-      "platformBalance": 797982295,
-      "expectedBalance": 797982295,
+      "platformBalance": 792631819,
+      "expectedBalance": 792631819,
       "reconciled": true,
       "floorHeld": true
     }
@@ -105,264 +105,264 @@
       "idempotencyKey": "disburse:req:req_1",
       "borrowerId": "kopi",
       "amount": 2200000,
-      "transferId": "tr_UiAOFcTvMPmMrkGao5Du-Q",
+      "transferId": "tr_fpeoYzKoPliUZOzGlVFCkQ",
       "status": "settled",
       "attempts": 1,
       "week": 3,
       "confirmedBy": "poll",
-      "requestId": "a789e41f-c1a0-40ba-a017-721424aebf79"
+      "requestId": "1a2846db-63a9-4b6d-a862-b7a0ccae2017"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w4",
       "borrowerId": "kopi",
       "amount": 75762,
-      "transferId": "ch_PB3RUzgrMkWbLMBDscG2hg",
+      "transferId": "ch_rJUf9f6MMd2sflds4jbJGg",
       "status": "settled",
       "attempts": 1,
       "week": 4,
       "confirmedBy": "poll",
-      "requestId": "cdcd3ae0-cf11-46b5-a1db-eb267b798a72"
+      "requestId": "df551731-829c-4bfd-aceb-ef91554ed1a6"
     },
     {
       "kind": "disburse",
       "idempotencyKey": "disburse:req:req_2",
       "borrowerId": "ledgerly",
       "amount": 2000000,
-      "transferId": "tr_OAC2GxAfPS-BfJ22v4TJOw",
+      "transferId": "tr_40f3hJxWMfeg5ORe5ynxWg",
       "status": "settled",
       "attempts": 1,
       "week": 4,
       "confirmedBy": "poll",
-      "requestId": "7f3c09bd-0f97-4de9-a13b-b1d88b0a5b3d"
+      "requestId": "9fb0814d-8589-46df-a05f-36a2a684d1f8"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w5",
       "borrowerId": "kopi",
       "amount": 71319,
-      "transferId": "ch_2WJxXv52PMGeUmC3QpLY8A",
+      "transferId": "ch_j4OVeTe0NVWn5sPZ20yYag",
       "status": "settled",
       "attempts": 1,
       "week": 5,
       "confirmedBy": "poll",
-      "requestId": "d88ca687-65a5-4192-a92e-693253be5118"
+      "requestId": "d815db6e-e442-474b-ac68-b7017a505680"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_2:w5",
       "borrowerId": "ledgerly",
       "amount": 81270,
-      "transferId": "ch_SOiDMzxLPPGQUgpbTAaZLA",
+      "transferId": "ch_47RkXK0XPTux58SDINvSIw",
       "status": "settled",
       "attempts": 1,
       "week": 5,
       "confirmedBy": "poll",
-      "requestId": "f6fb675e-aed1-47c3-a780-9880e7bb0fff"
+      "requestId": "b9cb802c-9ee4-4d27-a216-a3d6cac3865f"
     },
     {
       "kind": "disburse",
       "idempotencyKey": "disburse:req:req_3",
       "borrowerId": "nimbus",
       "amount": 2600000,
-      "transferId": "tr_4Y-Nvmo2PQOqfopxpDt0cA",
+      "transferId": "tr_APRdPSn-OraRQZgP-FPmig",
       "status": "settled",
       "attempts": 1,
       "week": 5,
       "confirmedBy": "poll",
-      "requestId": "f1dae98a-b377-4acc-a395-113d9a5e7183"
+      "requestId": "d214e241-1ff4-4152-a474-000153aedcf4"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w6",
       "borrowerId": "kopi",
       "amount": 68169,
-      "transferId": "ch_Ekq9U25ZNvquMgPU1G3xeQ",
+      "transferId": "ch_gRa1o3rMOyKtLEq5p8vpNQ",
       "status": "settled",
       "attempts": 1,
       "week": 6,
       "confirmedBy": "poll",
-      "requestId": "a8e0733d-a2ab-40ea-a993-dfc2073692bd"
+      "requestId": "89f279c1-7e37-4e6c-a3f5-6f24396f19cc"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_2:w6",
       "borrowerId": "ledgerly",
       "amount": 34657,
-      "transferId": "ch_a0YddXl3N_uwRNBFFaaHBg",
+      "transferId": "ch_kX-3hypVMVOdCuugMIX33A",
       "status": "settled",
       "attempts": 1,
       "week": 6,
       "confirmedBy": "poll",
-      "requestId": "7bc44985-5842-43ac-aaa6-a3c84478dcec"
+      "requestId": "9fb8704f-51ac-4209-aa8e-2061d09de2ae"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_3:w6",
       "borrowerId": "nimbus",
       "amount": 176029,
-      "transferId": "ch_J8sjoGtDOJeDQzko2th9oA",
+      "transferId": "ch_JFC9PP8wMwGS7KOK9fsKdg",
       "status": "settled",
       "attempts": 1,
       "week": 6,
       "confirmedBy": "poll",
-      "requestId": "738c612a-8a41-4b1c-a07e-9002155ed692"
+      "requestId": "4191c0b7-f7dd-4b0f-aa71-fa1f505cb201"
     },
     {
       "kind": "collect",
       "idempotencyKey": "catchup:rcv_4:w7",
       "borrowerId": "ledgerly",
       "amount": 51986,
-      "transferId": "ch_mNd2aS7WMziRX81aEDehFA",
+      "transferId": "ch_RtRZPvn2NfeHXjk3d0NVzA",
       "status": "settled",
       "attempts": 1,
       "week": 7,
       "confirmedBy": "poll",
-      "requestId": "ab5c02ce-3128-4aa4-af0e-9bb6add88ce9"
+      "requestId": "7bb61632-7d7e-4177-a376-98fc750d3c51"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w7",
       "borrowerId": "kopi",
       "amount": 63114,
-      "transferId": "ch_vLHFRz3WNs-U_UTp-j00XQ",
+      "transferId": "ch_lUjN-MWuO4GDWo3S-pzjnw",
       "status": "settled",
       "attempts": 1,
       "week": 7,
       "confirmedBy": "poll",
-      "requestId": "5efdbc89-04c5-412c-a1ed-39c010bb2152"
+      "requestId": "8866c408-5651-44df-a71b-99a2cafa6847"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_2:w7",
       "borrowerId": "ledgerly",
       "amount": 94421,
-      "transferId": "ch_hrydYw06PAaefB8_iEuREg",
+      "transferId": "ch_-l21fir5NaGzSIaJASCBoA",
       "status": "settled",
       "attempts": 1,
       "week": 7,
       "confirmedBy": "poll",
-      "requestId": "d1fd83d3-88a6-46ad-a5b1-24111625a784"
+      "requestId": "71f241ac-c9fa-47c4-a5d6-1296c0d913e7"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_3:w7",
       "borrowerId": "nimbus",
       "amount": 60824,
-      "transferId": "ch_i9uIEQBWPy6GhBNDt6juqA",
+      "transferId": "ch_ifF3gE01O6WvUntDi4IccA",
       "status": "settled",
       "attempts": 1,
       "week": 7,
       "confirmedBy": "poll",
-      "requestId": "e2c8032e-e1ec-4a4c-a38b-9db134bd9dc1"
+      "requestId": "afd42db0-f7eb-45e3-a560-6578b591fbae"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w8",
       "borrowerId": "kopi",
       "amount": 61526,
-      "transferId": "ch_NCfbE8eiNLewCQzQtPm9AQ",
+      "transferId": "ch_M8T9FYZvMd-Gq1OPCiwo8g",
       "status": "settled",
       "attempts": 1,
       "week": 8,
       "confirmedBy": "poll",
-      "requestId": "396a14be-998a-4798-aa0a-90242f218491"
+      "requestId": "2d8e8de3-4305-4a19-a512-6ea24eb19c38"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_2:w8",
       "borrowerId": "ledgerly",
       "amount": 96820,
-      "transferId": "ch_pbrmdj8RPVGyIXA5kKBnxA",
+      "transferId": "ch_isrNrSD6MzGyNqyYI_S8OA",
       "status": "settled",
       "attempts": 1,
       "week": 8,
       "confirmedBy": "poll",
-      "requestId": "593a8b23-28cb-4dfe-a3a6-ff0adab2353a"
+      "requestId": "48058c69-b77c-49b2-aa24-cacb6d24d07b"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_3:w8",
       "borrowerId": "nimbus",
       "amount": 64757,
-      "transferId": "ch_1gMkeHGjPHezdIMJyCWHMA",
+      "transferId": "ch_SbK6HwxlOcavUxwO1yU0fg",
       "status": "settled",
       "attempts": 1,
       "week": 8,
       "confirmedBy": "poll",
-      "requestId": "d39f6091-63cf-42fa-a1a5-d60243be2d73"
+      "requestId": "9e941231-03a7-4ded-a0e3-98e955c60c6d"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w9",
       "borrowerId": "kopi",
       "amount": 58923,
-      "transferId": "ch_Exvq3xlDPuyg5eIwyrlZAQ",
+      "transferId": "ch_G6F9kqi2MSmbkCdH1qDL8A",
       "status": "settled",
       "attempts": 1,
       "week": 9,
       "confirmedBy": "poll",
-      "requestId": "6d21feea-4295-4305-aa36-d739054a3c17"
+      "requestId": "49a43185-c881-4afe-a1a5-e8de8f254440"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_2:w9",
       "borrowerId": "ledgerly",
       "amount": 105638,
-      "transferId": "ch_khhEpIpaMsm_2S-WEYDL9g",
+      "transferId": "ch_7kLVgOlKOBKlCUC-IFf1mg",
       "status": "settled",
       "attempts": 1,
       "week": 9,
       "confirmedBy": "poll",
-      "requestId": "f0317bd3-f999-4e46-ab02-cf4ad78eaf5a"
+      "requestId": "f08ea5f5-ffbf-4009-aad4-0c3eb8ff888b"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_3:w9",
       "borrowerId": "nimbus",
       "amount": 60470,
-      "transferId": "ch_tzxKP7toNraWvkqhJqieyw",
+      "transferId": "ch_QOBn2X6rN5yJGbQ5UKcUeA",
       "status": "settled",
       "attempts": 1,
       "week": 9,
       "confirmedBy": "poll",
-      "requestId": "3de41c2c-fee2-495d-a13f-05e8b072feaa"
+      "requestId": "2b19754d-cecc-4d17-a4f1-fcd822061eb7"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_1:w10",
       "borrowerId": "kopi",
       "amount": 52692,
-      "transferId": "ch_6c9x8mjhMs2nGfHJ2bcIKQ",
+      "transferId": "ch_9Tpk7HYRPG6gNRUNOGUAVg",
       "status": "settled",
       "attempts": 1,
       "week": 10,
       "confirmedBy": "poll",
-      "requestId": "024066ec-05e0-4417-a7a0-30f439787d09"
+      "requestId": "486f0e75-c7df-4677-a05c-2d9d4b0e6d7f"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_2:w10",
       "borrowerId": "ledgerly",
       "amount": 110971,
-      "transferId": "ch_EeO8xrIcOSm8sAeXGO6ggg",
+      "transferId": "ch_kCLIa-5BOBGjsLPZq4kKMw",
       "status": "settled",
       "attempts": 1,
       "week": 10,
       "confirmedBy": "poll",
-      "requestId": "9b85c622-0501-44d8-a95f-145f0d98bad8"
+      "requestId": "b8293d0c-9f3e-4528-a049-ccf3edeffc74"
     },
     {
       "kind": "collect",
       "idempotencyKey": "collect:adv_3:w10",
       "borrowerId": "nimbus",
       "amount": 60176,
-      "transferId": "ch_1Rw87l_zP1mmBrL-wjgwXQ",
+      "transferId": "ch_vOJ7KBjKNFWoPRe0Z-QY3w",
       "status": "settled",
       "attempts": 1,
       "week": 10,
       "confirmedBy": "poll",
-      "requestId": "9516b283-e968-4a06-a296-b80d331ddd72"
+      "requestId": "b5092d20-6f95-4fcf-ad12-8a02c30c5fe1"
     }
   ],
   "receivables": [
@@ -389,8 +389,8 @@
           "amount": 2200000,
           "week": 3
         },
-        "platformBalance": 803332771,
-        "reserveFloor": 796332771,
+        "platformBalance": 797982295,
+        "reserveFloor": 790982295,
         "signals": {
           "avgWeeklyRevenue": 833801,
           "trendPct": 0,
@@ -419,7 +419,7 @@
           "amount": 2200000,
           "executeWeek": 3,
           "reallocations": [],
-          "projectedBalanceAfter": 800332771,
+          "projectedBalanceAfter": 794982295,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 176000,
@@ -437,7 +437,7 @@
           "amount": 2190000,
           "executeWeek": 3,
           "reallocations": [],
-          "projectedBalanceAfter": 800342771,
+          "projectedBalanceAfter": 794992295,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 175200,
@@ -455,7 +455,7 @@
           "amount": 0,
           "executeWeek": 3,
           "reallocations": [],
-          "projectedBalanceAfter": 802532771,
+          "projectedBalanceAfter": 797182295,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 0,
@@ -471,9 +471,9 @@
       ],
       "chosen": "full",
       "decidedBy": "rules",
-      "memo": "Kopi Roasters asked for $22,000. Chose full: fund $22,000 now. Borrower is healthy (stable revenue, trend 0%). Reserve floor holds with $8,003,328 projected. Next best: partial ($1,314), decline ($0). (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5gQUfNk9X6mrf8qoigN\"})",
+      "memo": "Kopi Roasters asked for $22,000. Chose full: fund $22,000 now. Borrower is healthy (stable revenue, trend 0%). Reserve floor holds with $7,949,823 projected. Next best: partial ($1,314), decline ($0). (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci7EXvWonX9QwQkho7AKp\"})",
       "receipts": [
-        "tr_UiAOFcTvMPmMrkGao5Du-Q"
+        "tr_fpeoYzKoPliUZOzGlVFCkQ"
       ],
       "approval": {
         "required": true,
@@ -492,8 +492,8 @@
           "amount": 2000000,
           "week": 4
         },
-        "platformBalance": 801208533,
-        "reserveFloor": 796332771,
+        "platformBalance": 795858057,
+        "reserveFloor": 790982295,
         "signals": {
           "avgWeeklyRevenue": 717050,
           "trendPct": 0,
@@ -522,7 +522,7 @@
           "amount": 2000000,
           "executeWeek": 4,
           "reallocations": [],
-          "projectedBalanceAfter": 798408533,
+          "projectedBalanceAfter": 793058057,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 160000,
@@ -540,7 +540,7 @@
           "amount": 1990000,
           "executeWeek": 4,
           "reallocations": [],
-          "projectedBalanceAfter": 798418533,
+          "projectedBalanceAfter": 793068057,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 159200,
@@ -558,7 +558,7 @@
           "amount": 2000000,
           "executeWeek": 5,
           "reallocations": [],
-          "projectedBalanceAfter": 798473409,
+          "projectedBalanceAfter": 793122933,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 160000,
@@ -576,7 +576,7 @@
           "amount": 0,
           "executeWeek": 4,
           "reallocations": [],
-          "projectedBalanceAfter": 800408533,
+          "projectedBalanceAfter": 795058057,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 0,
@@ -592,9 +592,9 @@
       ],
       "chosen": "full",
       "decidedBy": "rules",
-      "memo": "Ledgerly SaaS asked for $20,000. Chose full: fund $20,000 now. Borrower is healthy (stable revenue, trend 0%). Reserve floor holds with $7,984,085 projected. Next best: partial ($1,194), delay ($900). (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5gRpcCqYD3TK8VuiNkr\"})",
+      "memo": "Ledgerly SaaS asked for $20,000. Chose full: fund $20,000 now. Borrower is healthy (stable revenue, trend 0%). Reserve floor holds with $7,930,581 projected. Next best: partial ($1,194), delay ($900). (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci7EZB2hyCp29QDmHy3Xo\"})",
       "receipts": [
-        "tr_OAC2GxAfPS-BfJ22v4TJOw"
+        "tr_40f3hJxWMfeg5ORe5ynxWg"
       ],
       "approval": {
         "required": false,
@@ -613,8 +613,8 @@
           "amount": 2600000,
           "week": 5
         },
-        "platformBalance": 799361122,
-        "reserveFloor": 796332771,
+        "platformBalance": 794010646,
+        "reserveFloor": 790982295,
         "signals": {
           "avgWeeklyRevenue": 1382468,
           "trendPct": 0.009427747839051004,
@@ -643,7 +643,7 @@
           "amount": 2600000,
           "executeWeek": 5,
           "reallocations": [],
-          "projectedBalanceAfter": 795961122,
+          "projectedBalanceAfter": 790610646,
           "breachesFloor": true,
           "feasible": false,
           "expectedFee": 208000,
@@ -661,7 +661,7 @@
           "amount": 2220000,
           "executeWeek": 5,
           "reallocations": [],
-          "projectedBalanceAfter": 796341122,
+          "projectedBalanceAfter": 790990646,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 177600,
@@ -679,7 +679,7 @@
           "amount": 2600000,
           "executeWeek": 9,
           "reallocations": [],
-          "projectedBalanceAfter": 796451458,
+          "projectedBalanceAfter": 791100982,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 208000,
@@ -703,7 +703,7 @@
               "reduceBy": 371649
             }
           ],
-          "projectedBalanceAfter": 796332771,
+          "projectedBalanceAfter": 790982295,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 208000,
@@ -721,7 +721,7 @@
           "amount": 0,
           "executeWeek": 5,
           "reallocations": [],
-          "projectedBalanceAfter": 798561122,
+          "projectedBalanceAfter": 793210646,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 0,
@@ -737,9 +737,9 @@
       ],
       "chosen": "reallocate",
       "decidedBy": "rules",
-      "memo": "Nimbus Apparel asked for $26,000. Chose reallocate: fund $26,000 now by moving $3,716 from Kopi Roasters' pending advance. Borrower is healthy (stable revenue, trend 1%). Reserve floor holds with $7,963,328 projected. Next best: partial ($1,332), delay ($0). (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5gTJx4NgcpsdQjc6NCk\"})",
+      "memo": "Nimbus Apparel asked for $26,000. Chose reallocate: fund $26,000 now by moving $3,716 from Kopi Roasters' pending advance. Borrower is healthy (stable revenue, trend 1%). Reserve floor holds with $7,909,823 projected. Next best: partial ($1,332), delay ($0). (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci7Eacbsb5atotyafmyMx\"})",
       "receipts": [
-        "tr_4Y-Nvmo2PQOqfopxpDt0cA"
+        "tr_APRdPSn-OraRQZgP-FPmig"
       ],
       "approval": {
         "required": true,
@@ -758,8 +758,8 @@
           "amount": 428351,
           "week": 6
         },
-        "platformBalance": 797039977,
-        "reserveFloor": 796332771,
+        "platformBalance": 791689501,
+        "reserveFloor": 790982295,
         "signals": {
           "avgWeeklyRevenue": 717503,
           "trendPct": -0.13947966821832863,
@@ -787,7 +787,7 @@
           "amount": 0,
           "executeWeek": 6,
           "reallocations": [],
-          "projectedBalanceAfter": 797039977,
+          "projectedBalanceAfter": 791689501,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 0,
@@ -803,7 +803,7 @@
       ],
       "chosen": "decline",
       "decidedBy": "rules",
-      "memo": "Re-checked Kopi Roasters' pending $4,284 advance (approved top-up) before paying out. Withdrew it: capacity below minimum advance $2,000. Borrower is watch (revenue softening -14% over 3 weeks). Reserve floor holds with $7,970,400 projected. (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5gUyQ873fVmFm43RvzT\"})",
+      "memo": "Re-checked Kopi Roasters' pending $4,284 advance (approved top-up) before paying out. Withdrew it: capacity below minimum advance $2,000. Borrower is watch (revenue softening -14% over 3 weeks). Reserve floor holds with $7,916,895 projected. (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci7EcAvLkt8v4JLeVh47w\"})",
       "receipts": [],
       "approval": {
         "required": false,
@@ -846,8 +846,8 @@
           "amount": 1000000,
           "week": 8
         },
-        "platformBalance": 797533425,
-        "reserveFloor": 796332771,
+        "platformBalance": 792182949,
+        "reserveFloor": 790982295,
         "signals": {
           "avgWeeklyRevenue": 837810,
           "trendPct": -0.3939755099875705,
@@ -869,7 +869,7 @@
           "amount": 0,
           "executeWeek": 8,
           "reallocations": [],
-          "projectedBalanceAfter": 797533425,
+          "projectedBalanceAfter": 792182949,
           "breachesFloor": false,
           "feasible": true,
           "expectedFee": 0,
@@ -885,7 +885,7 @@
       ],
       "chosen": "decline",
       "decidedBy": "rules",
-      "memo": "Nimbus Apparel asked for $10,000. Chose decline: capacity below minimum advance $2,000. Borrower is stressed (last week revenue -52% vs recent average; 3-week revenue trend -39%). Reserve floor holds with $7,975,334 projected. (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci5gXxKDsuFkmQ5rRaXPU\"})",
+      "memo": "Nimbus Apparel asked for $10,000. Chose decline: capacity below minimum advance $2,000. Borrower is stressed (last week revenue -52% vs recent average; 3-week revenue trend -39%). Reserve floor holds with $7,921,829 projected. (Claude unavailable: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci7EfDbugg6S5iYK5BtpA\"})",
       "receipts": [],
       "approval": {
         "required": false,
@@ -970,21 +970,21 @@
   "floorHeldEveryWeek": true,
   "reconciledEveryWeek": true,
   "balanceReport": {
-    "requestedAt": "2026-12-16T16:00:32.463Z",
-    "id": "b5023e6a-49df-46e9-8d40-1d044b6b7ebb",
+    "requestedAt": "2026-12-17T11:42:36.428Z",
+    "id": "d121f273-dc2b-4966-8f87-ccd94c4cdc77",
     "status": "COMPLETED"
   },
   "portfolio": {
-    "at": "2026-12-16T16:00:32.463Z",
-    "reportId": "b5023e6a-49df-46e9-8d40-1d044b6b7ebb",
+    "at": "2026-12-17T11:42:36.428Z",
+    "reportId": "d121f273-dc2b-4966-8f87-ccd94c4cdc77",
     "reportLags": true,
     "rows": [
       {
         "label": "Platform",
         "accountId": "platform",
         "currency": "USD",
-        "expected": 797982295,
-        "live": 797982295,
+        "expected": 792631819,
+        "live": 792631819,
         "reportStale": false,
         "match": true
       },
@@ -992,11 +992,11 @@
         "label": "Kopi Roasters",
         "accountId": "acct_7S_5YI8hPQe5aQ2q_G9qBQ",
         "currency": "USD",
-        "expected": 330329365,
-        "live": 330329365,
-        "report": 321564386,
+        "expected": 339094344,
+        "live": 339094344,
+        "report": 330329365,
         "reportAsOf": 0,
-        "reportLastUpdate": "2026-12-16 01:09:12.159200 UTC",
+        "reportLastUpdate": "2026-12-16 16:00:08.240426 UTC",
         "reportStale": false,
         "match": true
       },
@@ -1004,11 +1004,11 @@
         "label": "Nimbus Apparel",
         "accountId": "acct_FgwSa3ueNfSo5T2x3GDpQQ",
         "currency": "USD",
-        "expected": 472460552,
-        "live": 472460552,
-        "report": 459877470,
+        "expected": 485043634,
+        "live": 485043634,
+        "report": 472460552,
         "reportAsOf": 0,
-        "reportLastUpdate": "2026-12-16 01:09:04.977540 UTC",
+        "reportLastUpdate": "2026-12-16 16:00:13.919045 UTC",
         "reportStale": false,
         "match": true
       },
@@ -1016,11 +1016,11 @@
         "label": "Ledgerly SaaS",
         "accountId": "acct_8iWqHGHoO2-WUR1NQeu2bQ",
         "currency": "USD",
-        "expected": 375087443,
-        "live": 375087443,
-        "report": 365101742,
+        "expected": 385073144,
+        "live": 385073144,
+        "report": 375087443,
         "reportAsOf": 0,
-        "reportLastUpdate": "2026-12-16 01:09:08.448662 UTC",
+        "reportLastUpdate": "2026-12-16 16:00:11.026517 UTC",
         "reportStale": false,
         "match": true
       }
@@ -1036,7 +1036,7 @@
       "expected": 826153,
       "confirmed": 826153,
       "depositIds": [
-        "adff91cd-3686-43ba-b6d8-b580c2c3c4c5"
+        "58f15fd0-cc4c-45a8-a584-122a5ba90509"
       ],
       "match": true
     },
@@ -1047,7 +1047,7 @@
       "expected": 1357599,
       "confirmed": 1357599,
       "depositIds": [
-        "35b3ea80-f706-475a-9435-9fff1020ecb6"
+        "17f9f0bd-0711-4d19-90da-0aca993e1529"
       ],
       "match": true
     },
@@ -1058,7 +1058,7 @@
       "expected": 652655,
       "confirmed": 652655,
       "depositIds": [
-        "9345ce5e-131c-44cc-8d1a-355b88d5a49b"
+        "b1c3a0e8-b1d9-4db6-97bb-519b73101a87"
       ],
       "match": true
     },
@@ -1069,7 +1069,7 @@
       "expected": 867488,
       "confirmed": 867488,
       "depositIds": [
-        "39009a5f-8976-4b9f-bc70-6c5d6a5202a9"
+        "3aed5c23-d90d-4afb-b72a-cfea4480cccd"
       ],
       "match": true
     },
@@ -1080,7 +1080,7 @@
       "expected": 1381514,
       "confirmed": 1381514,
       "depositIds": [
-        "fff68fa0-8940-40f1-8be5-2d4e1e85f7c5"
+        "b04b0325-7527-4979-aa41-e79a75ba9cdd"
       ],
       "match": true
     },
@@ -1091,7 +1091,7 @@
       "expected": 645476,
       "confirmed": 645476,
       "depositIds": [
-        "4f23995d-f067-474d-a1b2-173f046c0706"
+        "d5d67f6f-6fee-4c32-9ec8-698a21091bf4"
       ],
       "match": true
     },
@@ -1102,7 +1102,7 @@
       "expected": 807763,
       "confirmed": 807763,
       "depositIds": [
-        "483bcb26-f126-42b1-a653-fa9aea93c6bc"
+        "7786264f-1a51-45fe-92ea-511a86cb3d27"
       ],
       "match": true
     },
@@ -1113,7 +1113,7 @@
       "expected": 1371055,
       "confirmed": 1371055,
       "depositIds": [
-        "b49c82cb-6c31-4f00-8227-11d3a482a819"
+        "b71d95e1-e6bd-4c4c-b958-27c00a647918"
       ],
       "match": true
     },
@@ -1124,7 +1124,7 @@
       "expected": 744119,
       "confirmed": 744119,
       "depositIds": [
-        "8167ace5-f42f-4bf5-8584-7a8a3e88706d"
+        "cc0628a0-a244-434a-a7fe-98df47a9ae9f"
       ],
       "match": true
     },
@@ -1135,7 +1135,7 @@
       "expected": 757621,
       "confirmed": 757621,
       "depositIds": [
-        "8b55a8c8-fdf9-495f-9447-63d1b12bebd3"
+        "afb0d19b-4d8a-47f1-af52-f27a55784bff"
       ],
       "match": true
     },
@@ -1146,7 +1146,7 @@
       "expected": 1404864,
       "confirmed": 1404864,
       "depositIds": [
-        "d7a50576-5efe-45aa-b44f-3269f7594fba"
+        "85e09cce-ee58-4304-a1b5-40cf5eafdeee"
       ],
       "match": true
     },
@@ -1157,7 +1157,7 @@
       "expected": 761555,
       "confirmed": 761555,
       "depositIds": [
-        "77f59e17-6f68-43ed-ada3-810c05103bd5"
+        "1ea6fac3-294c-42c7-8863-bbed734c5bb9"
       ],
       "match": true
     },
@@ -1168,7 +1168,7 @@
       "expected": 713198,
       "confirmed": 713198,
       "depositIds": [
-        "803bdf3f-a7bd-4e2c-97d6-fdd7be6cf7a2"
+        "a99bc375-d969-4e79-90c0-7b30dfa92dba"
       ],
       "match": true
     },
@@ -1179,7 +1179,7 @@
       "expected": 1371486,
       "confirmed": 1371486,
       "depositIds": [
-        "cc831fb0-947d-4f3e-bc88-df6d52be7825"
+        "28f94419-3ce4-41c7-bb10-00e8554fddbc"
       ],
       "match": true
     },
@@ -1190,7 +1190,7 @@
       "expected": 812701,
       "confirmed": 812701,
       "depositIds": [
-        "d8532e8c-8721-4591-b83b-5e635b6ad7c9"
+        "3952b670-c660-403a-afb3-e96110360f8a"
       ],
       "match": true
     },
@@ -1201,7 +1201,7 @@
       "expected": 681690,
       "confirmed": 681690,
       "depositIds": [
-        "bd9794fd-9b7d-4273-afeb-81a14a476dd1"
+        "a220cfed-b900-4453-afcb-b2d6e4dae690"
       ],
       "match": true
     },
@@ -1212,7 +1212,7 @@
       "expected": 1466912,
       "confirmed": 1466912,
       "depositIds": [
-        "9ba7482a-18ab-4b16-9f4f-8447e547ab2e"
+        "e9a051c1-c277-4724-bb65-695e4b0662c8"
       ],
       "match": true
     },
@@ -1223,7 +1223,7 @@
       "expected": 346576,
       "confirmed": 346576,
       "depositIds": [
-        "0791c8f8-7bd0-467b-8759-57596790ea8a"
+        "39e46c7d-0aff-4492-87c1-daab4d2dc2b5"
       ],
       "match": true
     },
@@ -1234,7 +1234,7 @@
       "expected": 631147,
       "confirmed": 631147,
       "depositIds": [
-        "2340fd22-5254-45b5-99f5-80d1ed68d97c"
+        "c1415bce-9277-4f27-98c6-834b9dad86e3"
       ],
       "match": true
     },
@@ -1245,7 +1245,7 @@
       "expected": 506872,
       "confirmed": 506872,
       "depositIds": [
-        "d1d1023d-5071-4e71-8ea3-144447f4fb6e"
+        "375e99fd-146e-4052-8bed-8954803792c9"
       ],
       "match": true
     },
@@ -1256,7 +1256,7 @@
       "expected": 1464082,
       "confirmed": 1464082,
       "depositIds": [
-        "3bb74791-411c-4af9-b3d0-85d088b65d2c"
+        "e7fbb47a-1c2e-4a2b-9864-614dc3edde22"
       ],
       "match": true
     },
@@ -1267,7 +1267,7 @@
       "expected": 615264,
       "confirmed": 615264,
       "depositIds": [
-        "b881fab8-e01a-4dca-b615-c31018978200"
+        "59bf2ca6-2200-4769-9a9e-503c38e1b9fe"
       ],
       "match": true
     },
@@ -1278,7 +1278,7 @@
       "expected": 539645,
       "confirmed": 539645,
       "depositIds": [
-        "fbbbfadd-0ed5-466c-bffa-6bb59143993a"
+        "18d50287-2e98-4672-ad98-dda9902fada3"
       ],
       "match": true
     },
@@ -1289,7 +1289,7 @@
       "expected": 968203,
       "confirmed": 968203,
       "depositIds": [
-        "0cf52659-de8a-469c-9870-b1cd8235f5c4"
+        "6052f201-6e1c-4fd5-9a15-3f0f02441a57"
       ],
       "match": true
     },
@@ -1300,7 +1300,7 @@
       "expected": 589238,
       "confirmed": 589238,
       "depositIds": [
-        "350c9499-9eef-4979-8d27-c90123c3f8e4"
+        "19f98de0-f1ae-4fb6-b437-e8f061f60eb2"
       ],
       "match": true
     },
@@ -1311,7 +1311,7 @@
       "expected": 503921,
       "confirmed": 503921,
       "depositIds": [
-        "7700b2d0-21c1-4282-a3ac-3d4aac795c3c"
+        "0fceb1e4-e2d0-436f-9a4f-ea951a2e6a0d"
       ],
       "match": true
     },
@@ -1322,7 +1322,7 @@
       "expected": 1056384,
       "confirmed": 1056384,
       "depositIds": [
-        "930f6ef6-950c-42c9-9e4a-37b6491c74a3"
+        "e165c8d6-7ec9-41ac-9813-5636327169d4"
       ],
       "match": true
     },
@@ -1333,7 +1333,7 @@
       "expected": 526922,
       "confirmed": 526922,
       "depositIds": [
-        "392a6ae2-96ce-4439-88cd-41a58d4af60f"
+        "ddc22983-4b04-42a6-a471-cee03e015dd5"
       ],
       "match": true
     },
@@ -1344,7 +1344,7 @@
       "expected": 501470,
       "confirmed": 501470,
       "depositIds": [
-        "cfacf0a6-0658-472a-ba4e-61a1d8a32028"
+        "967eef66-4583-457e-b052-919f315692a5"
       ],
       "match": true
     },
@@ -1355,13 +1355,13 @@
       "expected": 1109713,
       "confirmed": 1109713,
       "depositIds": [
-        "9b743ee5-7ca3-4319-86d7-f28818e01fb4"
+        "d523c6ce-f8bb-47ae-a04d-76f3cf523cec"
       ],
       "match": true
     }
   ],
   "policy": {
-    "reserveFloor": 796332771,
+    "reserveFloor": 790982295,
     "approvalThreshold": 2000000,
     "maxBorrowerExposureBps": 3500,
     "advanceMultipleWeeks": 4
